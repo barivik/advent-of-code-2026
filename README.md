@@ -1,3 +1,13 @@
-# advent-of-code-2026
-This are my solutions and ideas to AoC 2026 problems.
-Hi, I'm Viktor! I'm a 15-year-old developer passionate about algorithmic optimization and low-level performance. I'm solving the AoC 2026 puzzles to sharpen my skills and am actively looking for software engineering internships or mentorship opportunities.
+# Advent of Code 2026
+My solutions in Python. One folder per day, each with tests.
+![tests](https://github.com/barivik/advent-of-code-2026/actions/workflows/test.yml/badge.svg)
+| Day | Puzzle | Solution |
+|-----|--------|----------|
+| 01  | Most common IDs | [day01](day01) |
+## Running a solution
+1. Clone the repo
+2. Put your own puzzle input in `dayXX/input.txt` (inputs are not included, AoC asks people not to share them)
+3. `python3 dayXX/solution.py dayXX/input.txt`
+## Tests
+    pip install pytest
+    pytest
